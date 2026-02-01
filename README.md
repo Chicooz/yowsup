@@ -19,6 +19,27 @@ Yowsup also comes with a cross platform command-line frontend called [yowsup-cli
  * **[yowsup-cli](https://github.com/tgalal/yowsup/wiki/yowsup-cli)**
  * **[Yowsup Library Documentation](https://github.com/tgalal/yowsup/wiki/Yowsup-Library-Documentation)**
 
+## Installation
+
+To install Yowsup, follow these steps:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Chicooz/yowsup.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd yowsup
+   ```
+
+3. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the examples or your custom scripts using Yowsup.
+
 ## License:
 MIT License:
 
